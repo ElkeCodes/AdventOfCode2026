@@ -7,6 +7,8 @@ import (
 
 	"adventofcode2026/days"
 	"adventofcode2026/days/day01"
+	"adventofcode2026/days/day02"
+	"adventofcode2026/days/day03"
 )
 
 func main() {
@@ -21,6 +23,8 @@ type solver func([]string) (int, error)
 func run(out io.Writer) error {
 	days := [][2]solver{
 		{day01.Part1, day01.Part2},
+		{day02.Part1, day02.Part2},
+		{day03.Part1, day03.Part2},
 	}
 	return runDays(days, out)
 }
